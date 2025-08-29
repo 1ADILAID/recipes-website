@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rcipe Website</title>
+    <style>
+        * {
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+            text-decoration: none;
+            font-family: sans-serif;
+        }
+        
+        body {
+            width: 100;
+            min-height: 100vh;
+            background: white;
+        }
+        
+        header {
+            height: 70px;
+            width: 100%;
+            background: rgb(59, 59, 59);
+            color: azure;
+            display: flex;
+            align-items: center;
+        }
+        
+        a {
+            color: white;
+        }
+        
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            align-items: center;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        nav ul li {
+            list-style: none;
+            display: inline;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+        
+        .logo {
+            font-size: 25px;
+        }
+        
+        .hero {
+            width: 100%;
+            height: auto;
+            background: url(images/heo-image.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 140px 0;
+            margin-bottom: 20px;
+        }
+        
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .search-box {
+            max-width: 550px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 15px auto;
+        }
+        
+        .search-box input {
+            width: 70%;
+            padding: 10px;
+            outline: none;
+            border: 0;
+            border-radius: 5px 0 0 5px;
+            font-size: 1rem;
+            border: 1px solid rgb(203, 29, 29);
+        }
+        
+        .search-box button {
+            padding: 10px 20px;
+            outline: none;
+            border: 0;
+            border-radius: 0 5px 5px 0;
+            font-size: 1rem;
+            background: rgb(203, 29, 29);
+            color: white;
+            cursor: pointer;
+        }
+        /*---------------recipe section----------*/
+        
+        .recipes {
+            padding: 50px 0;
+        }
+        
+        .recipes h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+        
+        .recipe-section {
+            width: 90%;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+        
+        .recipe-card {
+            background: white;
+            margin: 30px 10px;
+            border-radius: 8px;
+            border: 1px solid white;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgb(0, 0, 0, 0.5);
+        }
+        
+        .recipe-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+        
+        .recipe-card h2 {
+            font-size: 22px;
+            padding: 20px;
+        }
+        
+        .recipe-card p {
+            font-size: 18px;
+            padding: 20px;
+        }
+        
+        .recipe-card a {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: rgb(43, 42, 42);
+            color: white;
+            padding: 15px 0;
+            cursor: pointer;
+        }
+        /*---------------footer section----------*/
+        
+        footer {
+            background: rgb(47, 46, 46);
+            padding: 20px;
+            color: rgb(248, 248, 245);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <H1 class="logo">Delicious Recipe🍰</H1>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-link">
+                        <a href="#">Home</a>
+                    </li>
+                    <li class="nav-link">
+                        <a href="#">About</a>
+                    </li>
+                    <li class="nav-link">
+                        <a href="#">Recipes</a>
+                    </li>
+                    <li class="nav-link">
+                        <a href="#">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
+    <!---------------------------hero section------------------------>
+    <section>
+        <div class="hero">
+            <h1>Welcome To Our Recipe Collection</h1>
+            <P>Search Mouth watering Recipes To Satisfy Your Craving</P>
+            <form action="#" class="search-box">
+                <input type="text" placeholder="search recipe">
+                <button type="submit">search</button>
+            </form>
+        </div>
+    </section>
+    <!---------------------------recipe section------------------------>
+    <section class="recipes">
+        <h1>Featured Recipes</h1>
+        <div class="recipe-section">
+            <div class="recipe-card">
+                <img src="images/dish-1.jpg" alt="">
+                <h2>Strawberry Custard</h2>
+                <p>A creamy strawberry custard dessert made with fresh strawberries, milk, sugar, and a hint of vanilla, perfect for a sweet treat!</p>
+                <a href="#">View recipe</a>
+            </div>
+            <div class="recipe-card">
+                <img src="images/dish-2.jpg" alt="">
+                <h2>Strawberry Custard</h2>
+                <p>A creamy strawberry custard dessert made with fresh strawberries, milk, sugar, and a hint of vanilla, perfect for a sweet treat!</p>
+                <a href="#">View recipe</a>
+            </div>
+            <div class="recipe-card">
+                <img src="images/dish-3.jpg" alt="">
+                <h2>Strawberry Custard</h2>
+                <p>A creamy strawberry custard dessert made with fresh strawberries, milk, sugar, and a hint of vanilla, perfect for a sweet treat!</p>
+                <a href="#">View recipe</a>
+            </div>
+            <div class="recipe-card">
+                <img src="images/dish-4.jpg" alt="">
+                <h2>Strawberry Custard</h2>
+                <p>A creamy strawberry custard dessert made with fresh strawberries, milk, sugar, and a hint of vanilla, perfect for a sweet treat!</p>
+                <a href="#">view recipe</a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <p>&copy;2024 Delicious Recipes</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
